@@ -6,5 +6,5 @@ Tenho visto dois engines que me parecem os que estão mais bem enquadrados para 
 
 ## Interessante seguir no youtube:  
 [SykooTV](https://www.youtube.com/user/SykooTV) -> Para ouvir, é um canal de opinião de informação muito bem conseguido  
-[TairaGames]https://www.youtube.com/channel/UC16wQrBg9UVlWa6aGBd9q-w -> Para ouvir, canal diverso sobre game developing  
+[TairaGames](https://www.youtube.com/channel/UC16wQrBg9UVlWa6aGBd9q-w) -> Para ouvir, canal diverso sobre game developing  
 [Unity3D](https://www.youtube.com/user/Unity3D) -> Youtube do engine Unity3D e que tem informação interessante sobre updates e demonstrações da capacidade deste engine.  
