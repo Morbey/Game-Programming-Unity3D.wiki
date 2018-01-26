@@ -1,4 +1,8 @@
 Tenho visto dois engines que me parecem os que estão mais bem enquadrados para podermos fazer algo interessante de futuro. Existem muitos outros e obviamente, que se quiseres vê-los, até pode ser uma mais valia. Mas, como o tempo é pouco, aqui vai um resumo das coisas que eu fui vendo.  
+ 
+## Engines / Cursos e Informção importante
+[[Unity3D]]  
+[[Unreal Engine]]  
 
 ## Interessante seguir no youtube:  
 [SykooTV](https://www.youtube.com/user/SykooTV) -> Para ouvir, é um canal de opinião de informação muito bem conseguido  
@@ -12,8 +16,3 @@ Tenho visto dois engines que me parecem os que estão mais bem enquadrados para 
 [Tiles and Retro](http://www.reinerstilesets.de)  
 [Game Icons](http://game-icons.net/)  
 [5 Free Unity Asset Stores](https://ironic.games/unity-asset-store-reviews/top-5-free-assets)
-
-## Engines / Cursos e Informção importante
-[[Unity3D]]  
-[[Unreal Engine]]
-
